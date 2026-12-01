@@ -1,0 +1,1632 @@
+[
+  {
+    "image_hash": "40fa3ae9ca56b8a58930f5313a9fd5617aaa28db8b34aa024a1b24bb3eef37c0",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2177.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 26,
+        "product_id": 25,
+        "product_name": "Luxury Area Rug",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2177.png",
+        "image_name": "products/Screenshot_2177.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "4bc2140a3372247f709cda7e3a2064895e075de4a792b862152175a78ee912f7",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1970.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 2,
+        "product_id": 2,
+        "product_name": "Luxury Accent Chair",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1970.png",
+        "image_name": "products/Screenshot_1970.png"
+      },
+      {
+        "record_type": "variant",
+        "record_id": 7,
+        "product_id": 2,
+        "product_name": "Luxury Accent Chair",
+        "variant_id": 24,
+        "variant_name": "Configuration",
+        "variant_value": "Standard Chair",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1970.png",
+        "image_name": "variant_images/Screenshot_1970.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "7cb0b7410d88f30594511caea416696af5dd57fc3eb3f74a111e30c009e91f7d",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1971.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 3,
+        "product_id": 3,
+        "product_name": "Modern Coffee Table",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1971.png",
+        "image_name": "products/Screenshot_1971.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "cd10494061ac3d815673ea79e08ba9f60d7a23daf00448fcf5a1aa61014a8ad7",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1972.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 4,
+        "product_id": 5,
+        "product_name": "Premium Bed",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1972.png",
+        "image_name": "products/Screenshot_1972.png"
+      },
+      {
+        "record_type": "variant",
+        "record_id": 25,
+        "product_id": 5,
+        "product_name": "Premium Bed",
+        "variant_id": 3,
+        "variant_name": "Size",
+        "variant_value": "King Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1972.png",
+        "image_name": "variant_images/Screenshot_1972.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "ef422d0dcbd2274610355db751938ca1acfd5600e83c00fa8ae4956bfa5235ed",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1973.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 5,
+        "product_id": 6,
+        "product_name": "Modern Wardrobe",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1973.png",
+        "image_name": "products/Screenshot_1973.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "3c5af27b1b9458cbc1dfc2d1f2453ada26a7eed8e84dc2e834f3f28393f54fa3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1974.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 6,
+        "product_id": 7,
+        "product_name": "Premium Bedside Table",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1974.png",
+        "image_name": "products/Screenshot_1974.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "cab28d2db76117e77a8c53198f81444f4334b8310aeb232b3f43005b37b970fd",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1975.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 7,
+        "product_id": 8,
+        "product_name": "Modern Dressing Table",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1975.png",
+        "image_name": "products/Screenshot_1975.png"
+      },
+      {
+        "record_type": "variant",
+        "record_id": 16,
+        "product_id": 8,
+        "product_name": "Modern Dressing Table",
+        "variant_id": 18,
+        "variant_name": "Size",
+        "variant_value": "Large",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1975.png",
+        "image_name": "variant_images/Screenshot_1975.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "8b0b93f6e42fb4dd07da909489e82b4bc5b5c4369a604b825776c67d04ef7e66",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1976.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 8,
+        "product_id": 9,
+        "product_name": "Premium  Dining Table",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1976.png",
+        "image_name": "products/Screenshot_1976.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "cfe405f33d0f36d70bf3e304778b03234bec13a86c9a0bc8528d22558950050a",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1981.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 9,
+        "product_id": 4,
+        "product_name": "Modern TV Entertainment Unit",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1981.png",
+        "image_name": "products/Screenshot_1981.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "8c693cabaedf412c24a53df534de8bffad43139bfefe5cae78facc0c31cc7762",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1979.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 10,
+        "product_id": 10,
+        "product_name": "Designer Book Shelf",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1979.png",
+        "image_name": "products/Screenshot_1979.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "dd42f763849a608ae357b97bafd496b2c2ce03e0919b62b8586c04d461381603",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2059.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 11,
+        "product_id": 11,
+        "product_name": "Premium Refrigerator Collection",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2059.png",
+        "image_name": "products/Screenshot_2059.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "39053561eb17798943f2149bad3b455c554117384079a00abe84f222b8a366f5",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2067.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 12,
+        "product_id": 12,
+        "product_name": "Premium Front Load Washing Machine",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2067.png",
+        "image_name": "products/Screenshot_2067.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "52c926e5d909b3bdc0178846416f4d99e25aa70714bb16f1b7f16bd9bde18de3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2077.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 14,
+        "product_id": 13,
+        "product_name": "Premium Split Air Conditioner",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2077.png",
+        "image_name": "products/Screenshot_2077.png"
+      },
+      {
+        "record_type": "variant",
+        "record_id": 38,
+        "product_id": 13,
+        "product_name": "Premium Split Air Conditioner",
+        "variant_id": 37,
+        "variant_name": "Capacity",
+        "variant_value": "2 Ton",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2077.png",
+        "image_name": "variant_images/Screenshot_2077.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "94564778d0af0071dca415ceeb16a2cdc2878c41faf7772c37c1eaba98af9c67",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2079.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 15,
+        "product_id": 14,
+        "product_name": "Premium Convection Microwave Oven",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2079.png",
+        "image_name": "products/Screenshot_2079.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "c4f482cfcfd182397f71c240fc5945b47068261bb302bde3b0dfd9865c4f25f3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2088.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 16,
+        "product_id": 15,
+        "product_name": "Premium Dishwasher",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2088.png",
+        "image_name": "products/Screenshot_2088.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "bfa2cdcc2d352d39b2940d1d009011b7d03ebe4192ff45bf7ce9bc93e23139c7",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2096.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 17,
+        "product_id": 16,
+        "product_name": "Premium Robotic Vacuum Cleaner",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2096.png",
+        "image_name": "products/Screenshot_2096.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "91f9236b5271a6f1a53d935019171d6993768bd72510a5c0df5f1168d04aa3be",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2111.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 18,
+        "product_id": 17,
+        "product_name": "Premium Non-Stick Cookware Set",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2111.png",
+        "image_name": "products/Screenshot_2111.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "a06c629ea5e8a3dd5b26687d6776a7f4cad905a8d1884fb79efe192a425af76d",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2113.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 19,
+        "product_id": 18,
+        "product_name": "Premium Stainless Steel Knife Set",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2113.png",
+        "image_name": "products/Screenshot_2113.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "b8e0f3159c1688798b6ae851666a04df6cb5024889558fd05e59e6186da3fb63",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2121.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 20,
+        "product_id": 19,
+        "product_name": "Premium Kitchen Storage Container Set",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2121.png",
+        "image_name": "products/Screenshot_2121.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "a21856b552f275b59d750a906afe694121f040bfadeeb8ae2aa009c02dbe1760",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2148.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 23,
+        "product_id": 22,
+        "product_name": "Premium Smartphone",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2148.png",
+        "image_name": "products/Screenshot_2148.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "89dbad20a6e25ab3151ff1b41e2fb672f907727eaf55ef8d4d40c53b7b20c7a8",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1969.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 1,
+        "product_id": 1,
+        "product_name": "Premium Sofa",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_1969.png",
+        "image_name": "products/Screenshot_1969.png"
+      },
+      {
+        "record_type": "variant",
+        "record_id": 5,
+        "product_id": 1,
+        "product_name": "Premium Sofa",
+        "variant_id": 5,
+        "variant_name": "Configuration",
+        "variant_value": "3 Seater",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1969.png",
+        "image_name": "variant_images/Screenshot_1969.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "3a96603f0ff321288bd91537eb49445fccfc92ce88f817b62df1fa57f0192a8a",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2165.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 25,
+        "product_id": 24,
+        "product_name": "Premium Table Lamp",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2165.png",
+        "image_name": "products/Screenshot_2165.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "305f0fe515d6ac9a9434b52c5bb4933dcf84f11593e23ffb7fb5bdb88658977c",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2157.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 24,
+        "product_id": 23,
+        "product_name": "Luxury Decorative Vase",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2157.png",
+        "image_name": "products/Screenshot_2157.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "ef18cedd029cceb23cfc5407eac967c9cc753c6b9c497da0eef28759e09466e8",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2130.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 21,
+        "product_id": 20,
+        "product_name": "Premium 4K Smart TV",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2130.png",
+        "image_name": "products/Screenshot_2130.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "949a0d25bf474c09b95231a3f29f707e2a91a2371cacbab447b21208f6e7b9fb",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2138.png",
+    "records": [
+      {
+        "record_type": "product",
+        "record_id": 22,
+        "product_id": 21,
+        "product_name": "Premium Laptop",
+        "variant_id": null,
+        "variant_name": null,
+        "variant_value": null,
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\products\\Screenshot_2138.png",
+        "image_name": "products/Screenshot_2138.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "ba63708ff1feb71edf56d724e205068d8f1b2254fb7babfb0732c70da1df0f4d",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2032.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 19,
+        "product_id": 4,
+        "product_name": "Modern TV Entertainment Unit",
+        "variant_id": 15,
+        "variant_name": "TV Size",
+        "variant_value": "65 Inch",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2032.png",
+        "image_name": "variant_images/Screenshot_2032.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "49f190b25849cc5ddafd61371e5d782693bb6ddec8ec54d5e4184da5bcd95054",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1996.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 2,
+        "product_id": 9,
+        "product_name": "Premium  Dining Table",
+        "variant_id": 9,
+        "variant_name": "Seating Capacity",
+        "variant_value": "8 Seater",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1996.png",
+        "image_name": "variant_images/Screenshot_1996.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "a887122c42030bc705388afad4e46a14839a95867bf63e340500a6c390e96ee1",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2005.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 3,
+        "product_id": 1,
+        "product_name": "Premium Sofa",
+        "variant_id": 4,
+        "variant_name": "Configuration",
+        "variant_value": "2 Seater",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2005.png",
+        "image_name": "variant_images/Screenshot_2005.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "075e1281135118de043799d50e2a7280e67465ae01edbba252a5980576ee7304",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2006.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 4,
+        "product_id": 1,
+        "product_name": "Premium Sofa",
+        "variant_id": 6,
+        "variant_name": "Configuration",
+        "variant_value": "L Shape",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2006.png",
+        "image_name": "variant_images/Screenshot_2006.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "d8f04bcf3b29a936c4622034fbb822f83fdb0d5a7cf8d79229112018eabe8bb8",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2007.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 6,
+        "product_id": 2,
+        "product_name": "Luxury Accent Chair",
+        "variant_id": 25,
+        "variant_name": "Configuration",
+        "variant_value": "Recliner Chair",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2007.png",
+        "image_name": "variant_images/Screenshot_2007.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "e28143a542ea1ca88546aa38197737f2830530441d62d49b5888ea34ce94813d",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2008.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 8,
+        "product_id": 3,
+        "product_name": "Modern Coffee Table",
+        "variant_id": 21,
+        "variant_name": "Size",
+        "variant_value": "Small",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2008.png",
+        "image_name": "variant_images/Screenshot_2008.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "4be2dfd71f27802e2a75076ce8b7618477349ef2824c12f4c0d9790a4555d971",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2009.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 9,
+        "product_id": 3,
+        "product_name": "Modern Coffee Table",
+        "variant_id": 22,
+        "variant_name": "Size",
+        "variant_value": "Medium",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2009.png",
+        "image_name": "variant_images/Screenshot_2009.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "90f3e308182e6d91a6159a12b5b850e11cab25b2e15df779861620d48cc96295",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2010.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 10,
+        "product_id": 3,
+        "product_name": "Modern Coffee Table",
+        "variant_id": 23,
+        "variant_name": "Size",
+        "variant_value": "Large",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2010.png",
+        "image_name": "variant_images/Screenshot_2010.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "faade338773cb343604932c208fe384524a1c6362c1a6764570db603a3847128",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2049.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 11,
+        "product_id": 10,
+        "product_name": "Designer Book Shelf",
+        "variant_id": 28,
+        "variant_name": "Shelf Configuration",
+        "variant_value": "5 Shelf",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2049.png",
+        "image_name": "variant_images/Screenshot_2049.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "71a06b0aae75f93c7b73231741dc38f818983f7cb7d24591cebef5b048715123",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2048.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 12,
+        "product_id": 10,
+        "product_name": "Designer Book Shelf",
+        "variant_id": 27,
+        "variant_name": "Shelf Configuration",
+        "variant_value": "3 Shelf",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2048.png",
+        "image_name": "variant_images/Screenshot_2048.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "c6b8ecba226a39655cd38521a86aa64c6ffb48be995eaafa2f5917dfb94e4219",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2047.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 13,
+        "product_id": 10,
+        "product_name": "Designer Book Shelf",
+        "variant_id": 26,
+        "variant_name": "Shelf Configuration",
+        "variant_value": "2 Shelf",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2047.png",
+        "image_name": "variant_images/Screenshot_2047.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "c300f3f6574f065904e5c7f58ab13250f08510817698d7af85235f6be822fbd4",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2040.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 14,
+        "product_id": 7,
+        "product_name": "Premium Bedside Table",
+        "variant_id": 20,
+        "variant_name": "Drawer Configuration",
+        "variant_value": "2 Drawer",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2040.png",
+        "image_name": "variant_images/Screenshot_2040.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "feea426ce8a686d8cea65bcb4470b36e1a2bb96a25c356f019de52c50fbe1b5f",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2039.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 15,
+        "product_id": 7,
+        "product_name": "Premium Bedside Table",
+        "variant_id": 19,
+        "variant_name": "Drawer Configuration",
+        "variant_value": "1 Drawer",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2039.png",
+        "image_name": "variant_images/Screenshot_2039.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "33de3d8a97e6c5f84a89c0f70877dc41a0681d6d5de213258f0c6faefd43de1e",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2042.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 17,
+        "product_id": 8,
+        "product_name": "Modern Dressing Table",
+        "variant_id": 17,
+        "variant_name": "Size",
+        "variant_value": "Standard",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2042.png",
+        "image_name": "variant_images/Screenshot_2042.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "32ae7a7e145a5b33ebec86d45cf9e0199775c2215dd56969cbbb6532345e23e3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2041.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 18,
+        "product_id": 8,
+        "product_name": "Modern Dressing Table",
+        "variant_id": 16,
+        "variant_name": "Size",
+        "variant_value": "Compact",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2041.png",
+        "image_name": "variant_images/Screenshot_2041.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "a61ffe2ce3013e438f78a6e30bba4ac4be77157cd0743fd3fff31ed8180fe71e",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1997.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 1,
+        "product_id": 9,
+        "product_name": "Premium  Dining Table",
+        "variant_id": 7,
+        "variant_name": "Seating Capacity",
+        "variant_value": "4 Seater",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_1997.png",
+        "image_name": "variant_images/Screenshot_1997.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "2d17a101f5f2166836fefdff655526caa6bf9fd993d0607e6f2b61b638cb295e",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2031.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 20,
+        "product_id": 4,
+        "product_name": "Modern TV Entertainment Unit",
+        "variant_id": 14,
+        "variant_name": "TV Size",
+        "variant_value": "55 Inch",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2031.png",
+        "image_name": "variant_images/Screenshot_2031.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "7821ab07379c9a3d5d027f05cb47614137d123fae6236bdd19fb71f376865e24",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2030.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 21,
+        "product_id": 4,
+        "product_name": "Modern TV Entertainment Unit",
+        "variant_id": 13,
+        "variant_name": "TV Size",
+        "variant_value": "43 Inch",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2030.png",
+        "image_name": "variant_images/Screenshot_2030.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "3949087ef9be77632eb06f7588aae235b8de8c589ac21b7f012c93ed0577c205",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2038.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 22,
+        "product_id": 6,
+        "product_name": "Modern Wardrobe",
+        "variant_id": 12,
+        "variant_name": "Door Configuration",
+        "variant_value": "4 Door",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2038.png",
+        "image_name": "variant_images/Screenshot_2038.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "68e7a7f4716c873e8ddcb19bf515e1a32b3f278e0050f47fc065745575efa07a",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2037.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 23,
+        "product_id": 6,
+        "product_name": "Modern Wardrobe",
+        "variant_id": 11,
+        "variant_name": "Door Configuration",
+        "variant_value": "3 Door",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2037.png",
+        "image_name": "variant_images/Screenshot_2037.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "1ef09549710799d8a9bdb775bab76d2460a70ca6955d7ca373f33404d015b1cc",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2035.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 24,
+        "product_id": 6,
+        "product_name": "Modern Wardrobe",
+        "variant_id": 10,
+        "variant_name": "Door Configuration",
+        "variant_value": "2 Door",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2035.png",
+        "image_name": "variant_images/Screenshot_2035.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "40ecec57d7034f992bc43bbbd3b7df050d837ffa1841b1770e44cfe206d69056",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2034.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 26,
+        "product_id": 5,
+        "product_name": "Premium Bed",
+        "variant_id": 2,
+        "variant_name": "Size",
+        "variant_value": "Queen Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2034.png",
+        "image_name": "variant_images/Screenshot_2034.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "d925f2c5d75d3d4d0a1e47f14485b0384151133d211b28d18c71b506f91d5ce3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2033.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 27,
+        "product_id": 5,
+        "product_name": "Premium Bed",
+        "variant_id": 1,
+        "variant_name": "Size",
+        "variant_value": "Single Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2033.png",
+        "image_name": "variant_images/Screenshot_2033.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "781623daf4dc5b81ffac4ba5b1dc70e721d4fa9d067cd881e7fc5d9a1c22c00c",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2056.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 28,
+        "product_id": 11,
+        "product_name": "Premium Refrigerator Collection",
+        "variant_id": 29,
+        "variant_name": "Door Type",
+        "variant_value": "Single Door",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2056.png",
+        "image_name": "variant_images/Screenshot_2056.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "f586d9d6884dd81c9b380b76474ed31b0c8af221881b921620267406c963224c",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2057.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 29,
+        "product_id": 11,
+        "product_name": "Premium Refrigerator Collection",
+        "variant_id": 30,
+        "variant_name": "Door Type",
+        "variant_value": "Double Door",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2057.png",
+        "image_name": "variant_images/Screenshot_2057.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "55751ef7d384671dd2ccfc008164e909f0f1ae975f23806c64001124e3916ff4",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2058.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 30,
+        "product_id": 11,
+        "product_name": "Premium Refrigerator Collection",
+        "variant_id": 31,
+        "variant_name": "Door Type",
+        "variant_value": "Side-by-Side",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2058.png",
+        "image_name": "variant_images/Screenshot_2058.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "c89123b3b1310ee633547313148b11a902a1ac3ff58626247b757759596e7a25",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2073.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 37,
+        "product_id": 13,
+        "product_name": "Premium Split Air Conditioner",
+        "variant_id": 36,
+        "variant_name": "Capacity",
+        "variant_value": "1.5 Ton",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2073.png",
+        "image_name": "variant_images/Screenshot_2073.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "79eb2c086ae2d6db8d1241a67208085715016b68d082771f183dd57b9500c364",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2076.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 39,
+        "product_id": 13,
+        "product_name": "Premium Split Air Conditioner",
+        "variant_id": 38,
+        "variant_name": "Capacity",
+        "variant_value": "1 Ton",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2076.png",
+        "image_name": "variant_images/Screenshot_2076.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "504822b59898ae101f40c7c18baff9153bb0190d00d5acd466ef3ee6fdde2831",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2086_GbNbvaS.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 43,
+        "product_id": 14,
+        "product_name": "Premium Convection Microwave Oven",
+        "variant_id": 41,
+        "variant_name": "Capacity",
+        "variant_value": "32L",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2086_GbNbvaS.png",
+        "image_name": "variant_images/Screenshot_2086_GbNbvaS.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "5e7896c7e2261826c972dc8c341aed060f0b548eefdcb9c12ce9d93dd0beee09",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2085_eb404pt.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 44,
+        "product_id": 14,
+        "product_name": "Premium Convection Microwave Oven",
+        "variant_id": 40,
+        "variant_name": "Capacity",
+        "variant_value": "28L",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2085_eb404pt.png",
+        "image_name": "variant_images/Screenshot_2085_eb404pt.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "b870cdf22b82a4f8b66fe5b44bbc39fe715c70909a0b12909829986dd3bf020c",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2092.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 46,
+        "product_id": 15,
+        "product_name": "Premium Dishwasher",
+        "variant_id": 42,
+        "variant_name": "Capacity",
+        "variant_value": "12 Place Settings",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2092.png",
+        "image_name": "variant_images/Screenshot_2092.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "a91940ebb012b0399f88c544b1170e884a4cff6b20437a525831578d8f02096d",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2093.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 47,
+        "product_id": 15,
+        "product_name": "Premium Dishwasher",
+        "variant_id": 43,
+        "variant_name": "Capacity",
+        "variant_value": "14 Place Settings",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2093.png",
+        "image_name": "variant_images/Screenshot_2093.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "f942ba4aecec9328b641a07d13494d2b2831ffc6d5561ef17973e4445497bd11",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2094.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 48,
+        "product_id": 15,
+        "product_name": "Premium Dishwasher",
+        "variant_id": 44,
+        "variant_name": "Capacity",
+        "variant_value": "15 Place Settings",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2094.png",
+        "image_name": "variant_images/Screenshot_2094.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "c34a4023d48f596791134e80d27956b7ed73f576c85012017abe34ad1cb305f7",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2109.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 52,
+        "product_id": 17,
+        "product_name": "Premium Non-Stick Cookware Set",
+        "variant_id": 48,
+        "variant_name": "Non Stick Set",
+        "variant_value": "5 Piece Set",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2109.png",
+        "image_name": "variant_images/Screenshot_2109.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "d0992537811b374d4bb28b874de79f648e08feb9452e5d6ab472cb511d105eac",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2105.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 53,
+        "product_id": 17,
+        "product_name": "Premium Non-Stick Cookware Set",
+        "variant_id": 49,
+        "variant_name": "Non Stick Set",
+        "variant_value": "7 Piece Set",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2105.png",
+        "image_name": "variant_images/Screenshot_2105.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "2df000a8c8502d2fd9f838d6fa34890cc65c1d12364b8340d9d55adaf42872ff",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2110.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 54,
+        "product_id": 17,
+        "product_name": "Premium Non-Stick Cookware Set",
+        "variant_id": 50,
+        "variant_name": "Non Stick Set",
+        "variant_value": "10 Piece Set",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2110.png",
+        "image_name": "variant_images/Screenshot_2110.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "4ffe417c41708cfea66d5dcabd42b9dd5282b30ec544b3e29f0aaf0e50b5f20e",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2117.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 55,
+        "product_id": 18,
+        "product_name": "Premium Stainless Steel Knife Set",
+        "variant_id": 51,
+        "variant_name": "5 Piece Set",
+        "variant_value": "5 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2117.png",
+        "image_name": "variant_images/Screenshot_2117.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "886135e52ee97665c6f67407b9120100ce38f53e78a0aec0e509935709c04d84",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2118.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 56,
+        "product_id": 18,
+        "product_name": "Premium Stainless Steel Knife Set",
+        "variant_id": 52,
+        "variant_name": "7 Piece Set",
+        "variant_value": "7 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2118.png",
+        "image_name": "variant_images/Screenshot_2118.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "f0832f6362f8110a8ef710180905e4637a0c8b4480db3cb4d92652a0ae1d929b",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2119.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 57,
+        "product_id": 18,
+        "product_name": "Premium Stainless Steel Knife Set",
+        "variant_id": 53,
+        "variant_name": "10 Piece Set",
+        "variant_value": "10 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2119.png",
+        "image_name": "variant_images/Screenshot_2119.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "8255cd1267e65a544c550b4140c3c362af0664f0aab51d4df12b0a9c02d1bbf2",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2102.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 51,
+        "product_id": 16,
+        "product_name": "Premium Robotic Vacuum Cleaner",
+        "variant_id": 47,
+        "variant_name": "Model",
+        "variant_value": "Premium Auto Dock",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2102.png",
+        "image_name": "variant_images/Screenshot_2102.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "8b444be44eca80d9fdb04d85097ad3fdb6791ab2c17d9908001ac4be8e5f4ce7",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2169.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 74,
+        "product_id": 24,
+        "product_name": "Premium Table Lamp",
+        "variant_id": 69,
+        "variant_name": "Classic",
+        "variant_value": "Classic Design",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2169.png",
+        "image_name": "variant_images/Screenshot_2169.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "404326217a0961e6c1ee3166a1abd14357eeff6c4bab2b4cffe9e2f6f0b448b3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2170.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 75,
+        "product_id": 24,
+        "product_name": "Premium Table Lamp",
+        "variant_id": 70,
+        "variant_name": "Modern",
+        "variant_value": "Modern Design",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2170.png",
+        "image_name": "variant_images/Screenshot_2170.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "fc7b586d989fea2aa44ce84ba799b4c083edb571f237990c5543cd80da8bb041",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2172.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 76,
+        "product_id": 24,
+        "product_name": "Premium Table Lamp",
+        "variant_id": 71,
+        "variant_name": "Luxury",
+        "variant_value": "Luxury Design",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2172.png",
+        "image_name": "variant_images/Screenshot_2172.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "94603111c43bfd64e350c9919211e9c1ee4e50c33ab02fc81dcb8bfae4b606ee",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2178.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 77,
+        "product_id": 25,
+        "product_name": "Luxury Area Rug",
+        "variant_id": 72,
+        "variant_name": "Small",
+        "variant_value": "Small Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2178.png",
+        "image_name": "variant_images/Screenshot_2178.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "ea16ecbe30ddba10a91f457e2241d73bf01ebc9fbb36d28e4ecb9ccdf4165144",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2179.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 78,
+        "product_id": 25,
+        "product_name": "Luxury Area Rug",
+        "variant_id": 73,
+        "variant_name": "Medium",
+        "variant_value": "Medium Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2179.png",
+        "image_name": "variant_images/Screenshot_2179.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "27878a49205d5d31cb64d7e7fb7b2c4a163d985fc9d885b1afb11e3f6e652532",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Elegant_Beige_and_Brown_Living_Room_Rug.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 79,
+        "product_id": 25,
+        "product_name": "Luxury Area Rug",
+        "variant_id": 74,
+        "variant_name": "Large",
+        "variant_value": "Large Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Elegant_Beige_and_Brown_Living_Room_Rug.png",
+        "image_name": "variant_images/Elegant_Beige_and_Brown_Living_Room_Rug.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "0f26432205717297bca99839c31847e403613780b7165c6e7dd88ed8ca9e9a74",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2125.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 58,
+        "product_id": 19,
+        "product_name": "Premium Kitchen Storage Container Set",
+        "variant_id": 54,
+        "variant_name": "5 Piece Set",
+        "variant_value": "5 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2125.png",
+        "image_name": "variant_images/Screenshot_2125.png"
+      },
+      {
+        "record_type": "variant",
+        "record_id": 59,
+        "product_id": 19,
+        "product_name": "Premium Kitchen Storage Container Set",
+        "variant_id": 54,
+        "variant_name": "5 Piece Set",
+        "variant_value": "5 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2125_w7KOVQG.png",
+        "image_name": "variant_images/Screenshot_2125_w7KOVQG.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "a3d03c486185d685ebfad69097131a3a0f05434d398772dab0e6026c6aa6fbb3",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2126.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 60,
+        "product_id": 19,
+        "product_name": "Premium Kitchen Storage Container Set",
+        "variant_id": 55,
+        "variant_name": "12 Piece Set",
+        "variant_value": "12 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2126.png",
+        "image_name": "variant_images/Screenshot_2126.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "24d8b3a5e44b9cfec14682f6992dee54beb6592c8a88496a737cb3bce4d87bcf",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2127.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 61,
+        "product_id": 19,
+        "product_name": "Premium Kitchen Storage Container Set",
+        "variant_id": 56,
+        "variant_name": "18 Pieces Set",
+        "variant_value": "18 Pieces",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2127.png",
+        "image_name": "variant_images/Screenshot_2127.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "33098992632638119a1c21bf7675f959a1791d7b4938dc437817d5c518a316f4",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2134.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 62,
+        "product_id": 20,
+        "product_name": "Premium 4K Smart TV",
+        "variant_id": 57,
+        "variant_name": "43 Inch",
+        "variant_value": "43 Inch",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2134.png",
+        "image_name": "variant_images/Screenshot_2134.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "6e9cc0069764651f897987a8754a18362a6669168e444e63f888703a026641a0",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2135.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 63,
+        "product_id": 20,
+        "product_name": "Premium 4K Smart TV",
+        "variant_id": 58,
+        "variant_name": "55 Inch",
+        "variant_value": "55 Inch",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2135.png",
+        "image_name": "variant_images/Screenshot_2135.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "56f8bda72765ac1bfe372e5801148aa5f38eb0a7d979a308f388963c62344a51",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2136.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 64,
+        "product_id": 20,
+        "product_name": "Premium 4K Smart TV",
+        "variant_id": 59,
+        "variant_name": "66 Inch",
+        "variant_value": "66 Inch",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2136.png",
+        "image_name": "variant_images/Screenshot_2136.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "717a04daf580293fadda82b2759046d6886835fbfda866685d8905597c0f9480",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2146.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 65,
+        "product_id": 21,
+        "product_name": "Premium Laptop",
+        "variant_id": 60,
+        "variant_name": "8GB / 256GB",
+        "variant_value": "8GB RAM / 256GB SSD",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2146.png",
+        "image_name": "variant_images/Screenshot_2146.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "2817d678751043a8645948493ad4b4114f1b0651c75ad934b6bf31f3be137905",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2065_X5CTbE2.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 34,
+        "product_id": 12,
+        "product_name": "Premium Front Load Washing Machine",
+        "variant_id": 34,
+        "variant_name": "Capacity",
+        "variant_value": "9 KG",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2065_X5CTbE2.png",
+        "image_name": "variant_images/Screenshot_2065_X5CTbE2.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "683558fa51f0c781bcd79ae7fdecb874e41cca6569df5531c041a6ae66043577",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2064_FOyfolX.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 35,
+        "product_id": 12,
+        "product_name": "Premium Front Load Washing Machine",
+        "variant_id": 33,
+        "variant_name": "Capacity",
+        "variant_value": "7.5 KG",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2064_FOyfolX.png",
+        "image_name": "variant_images/Screenshot_2064_FOyfolX.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "52f390b898aea0b13f50860882d2fe34f05ec6901e3d9db4bc1efa1d5166b0e9",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2063_euEHEjq.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 36,
+        "product_id": 12,
+        "product_name": "Premium Front Load Washing Machine",
+        "variant_id": 32,
+        "variant_name": "Capacity",
+        "variant_value": "6.5 KG",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2063_euEHEjq.png",
+        "image_name": "variant_images/Screenshot_2063_euEHEjq.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "e65ab508cc3114c55092ea441dc67017ba8403f163caced3b3d9d6df2fcc7b21",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2143.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 66,
+        "product_id": 21,
+        "product_name": "Premium Laptop",
+        "variant_id": 61,
+        "variant_name": "16GB / 512GB",
+        "variant_value": "16GB RAM / 512GB SSD",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2143.png",
+        "image_name": "variant_images/Screenshot_2143.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "e5be684b0a75020eb5aa94a05716a074587a71c8d5b26440faf611355fb7e146",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2144.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 67,
+        "product_id": 21,
+        "product_name": "Premium Laptop",
+        "variant_id": 62,
+        "variant_name": "16GB / 1TB",
+        "variant_value": "16GB RAM / 1TB SSD",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2144.png",
+        "image_name": "variant_images/Screenshot_2144.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "8598e5dde94f1e4b8d5aa3426228d72c7a1a4bdfe11f10f0296851684ae17051",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2152.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 68,
+        "product_id": 22,
+        "product_name": "Premium Smartphone",
+        "variant_id": 63,
+        "variant_name": "128GB",
+        "variant_value": "8GB RAM / 128GB",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2152.png",
+        "image_name": "variant_images/Screenshot_2152.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "f811789b8ffacb42cf0b5269baaf132ed29a0221098efbf74b215f31325d284d",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2155.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 69,
+        "product_id": 22,
+        "product_name": "Premium Smartphone",
+        "variant_id": 64,
+        "variant_name": "256GB",
+        "variant_value": "8GB RAM / 256GB",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2155.png",
+        "image_name": "variant_images/Screenshot_2155.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "5c037846be63107cf6e5a5b250b6edbb38bf16e5832bea69aa5a3f15d161a452",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2154.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 70,
+        "product_id": 22,
+        "product_name": "Premium Smartphone",
+        "variant_id": 65,
+        "variant_name": "512GB",
+        "variant_value": "12GB RAM / 512GB",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2154.png",
+        "image_name": "variant_images/Screenshot_2154.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "e1e1cb133b1d27305d22dd899b8acc44602104cca54812a6dbfa7b58fb8f1511",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2083.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 45,
+        "product_id": 14,
+        "product_name": "Premium Convection Microwave Oven",
+        "variant_id": 39,
+        "variant_name": "Capacity",
+        "variant_value": "25L",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2083.png",
+        "image_name": "variant_images/Screenshot_2083.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "04b914fdc32ab55e04790d6595660308cd73c58105b405bf96ee372290c6fbf2",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2161.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 71,
+        "product_id": 23,
+        "product_name": "Luxury Decorative Vase",
+        "variant_id": 66,
+        "variant_name": "Small",
+        "variant_value": "Small Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2161.png",
+        "image_name": "variant_images/Screenshot_2161.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "8c7c94bb0cf14e2a379352c5d712e8b23d99ea215593702d6ddef25e202a6db0",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2162.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 72,
+        "product_id": 23,
+        "product_name": "Luxury Decorative Vase",
+        "variant_id": 67,
+        "variant_name": "Medium",
+        "variant_value": "Medium Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2162.png",
+        "image_name": "variant_images/Screenshot_2162.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "227752868d6498cd2f1ee9aba0ebd1ffc00a7e189d766804fd6d073daf45565a",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2163.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 73,
+        "product_id": 23,
+        "product_name": "Luxury Decorative Vase",
+        "variant_id": 68,
+        "variant_name": "Large",
+        "variant_value": "Large Size",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2163.png",
+        "image_name": "variant_images/Screenshot_2163.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "7c4080605db23f35409f3f0260a18cd56ef589209e4ec0cd319e72db43e7b59f",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2101.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 50,
+        "product_id": 16,
+        "product_name": "Premium Robotic Vacuum Cleaner",
+        "variant_id": 46,
+        "variant_name": "Model",
+        "variant_value": "Smart Navigation",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2101.png",
+        "image_name": "variant_images/Screenshot_2101.png"
+      }
+    ]
+  },
+  {
+    "image_hash": "9fd6f02d6c81ee49802111426ecdfdaf125c3f53c35c43226b9fe81eb2e3e8c5",
+    "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2100.png",
+    "records": [
+      {
+        "record_type": "variant",
+        "record_id": 49,
+        "product_id": 16,
+        "product_name": "Premium Robotic Vacuum Cleaner",
+        "variant_id": 45,
+        "variant_name": "Model",
+        "variant_value": "Essential",
+        "image_path": "D:\\GenAi\\ASARA_Ecommerce\\backend\\media\\variant_images\\Screenshot_2100.png",
+        "image_name": "variant_images/Screenshot_2100.png"
+      }
+    ]
+  }
+]

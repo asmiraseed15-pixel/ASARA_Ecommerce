@@ -1,0 +1,135 @@
+
+.blog-detail-page {
+  min-height: 100vh;
+  background: #f8f4ed;
+  color: #39271f;
+  padding: 55px 7%;
+}
+
+.blog-detail-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.blog-detail-back {
+  color: #8b6246;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.blog-detail-header {
+  max-width: 850px;
+  margin: 75px auto 45px;
+  text-align: center;
+}
+
+.blog-detail-header > span {
+  color: #a77b4d;
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.blog-detail-header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.blog-detail-header > p {
+  color: #806e61;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.blog-detail-meta {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 28px;
+  color: #987b65;
+  font-size: 13px;
+}
+
+.blog-detail-cover {
+  width: 100%;
+  max-height: 560px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 55px;
+}
+
+.blog-detail-content {
+  max-width: 760px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 2;
+  color: #655247;
+}
+
+.blog-detail-content h2,
+.blog-detail-content h3 {
+  font-family: "Playfair Display", serif;
+  color: #39271f;
+  line-height: 1.4;
+  margin: 38px 0 15px;
+}
+
+.blog-detail-content h2 {
+  font-size: 32px;
+}
+
+.blog-detail-content h3 {
+  font-size: 25px;
+}
+
+.blog-detail-content p {
+  margin: 0 0 20px;
+}
+
+.blog-detail-footer {
+  text-align: center;
+  margin: 75px auto 20px;
+  padding: 45px 20px;
+  background: #eee4d6;
+  border-radius: 8px;
+}
+
+.blog-detail-footer p {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+}
+
+.blog-detail-footer a {
+  color: #8b6246;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.blog-detail-status {
+  min-height: 60vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+@media (max-width: 600px) {
+  .blog-detail-page {
+    padding: 35px 5%;
+  }
+
+  .blog-detail-header {
+    margin-top: 50px;
+  }
+
+  .blog-detail-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .blog-detail-content {
+    font-size: 15px;
+  }
+}

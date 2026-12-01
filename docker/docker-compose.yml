@@ -1,0 +1,22 @@
+
+services:
+  asara_postgres:
+    image: postgres:16
+    container_name: asara_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: asara_db
+      POSTGRES_USER: asara_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5434:5432"
+    volumes:
+      - asara_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U asara_user -d asara_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  asara_postgres_data:

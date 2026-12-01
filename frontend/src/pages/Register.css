@@ -1,0 +1,453 @@
+
+/* =========================================================
+   ASARA — PREMIUM REGISTER PAGE
+   Cream · Mocha · Espresso · Antique Gold
+========================================================= */
+
+.asara-auth-page {
+  --auth-cream: #faf6ef;
+  --auth-sand: #eee2d2;
+  --auth-mocha: #8b6951;
+  --auth-espresso: #432d21;
+  --auth-dark: #302016;
+  --auth-gold: #b28a50;
+  --auth-border: #e5d7c6;
+  --auth-muted: #8b7a6a;
+
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px 24px 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(178, 138, 80, 0.10), transparent 30%),
+    radial-gradient(circle at 85% 80%, rgba(139, 105, 81, 0.10), transparent 30%),
+    linear-gradient(135deg, #faf6ef, #f0e5d7, #fbf7f0);
+  overflow: hidden;
+}
+
+.asara-auth-page::before,
+.asara-auth-page::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.asara-auth-page::before {
+  width: 360px;
+  height: 360px;
+  top: -160px;
+  left: -130px;
+  border: 1px solid rgba(178, 138, 80, 0.18);
+  animation: registerFloat 9s ease-in-out infinite;
+}
+
+.asara-auth-page::after {
+  width: 420px;
+  height: 420px;
+  bottom: -230px;
+  right: -160px;
+  border: 1px solid rgba(139, 105, 81, 0.16);
+  animation: registerFloat 11s ease-in-out infinite reverse;
+}
+
+/* Navigation */
+
+.asara-register-navigation {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 1150px);
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.asara-register-back,
+.asara-register-continue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.asara-register-back {
+  color: var(--auth-espresso);
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid var(--auth-border);
+  cursor: pointer;
+}
+
+.asara-register-continue {
+  color: #fff;
+  background: var(--auth-espresso);
+  border: 1px solid var(--auth-espresso);
+}
+
+.asara-register-back:hover {
+  color: #fff;
+  background: var(--auth-espresso);
+  transform: translateX(-4px);
+}
+
+.asara-register-continue:hover {
+  background: var(--auth-gold);
+  border-color: var(--auth-gold);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(67, 45, 33, 0.15);
+}
+
+/* Register card */
+
+.asara-auth-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 510px);
+  margin: 0 auto;
+  padding: 32px 38px 30px;
+  background: rgba(255, 253, 249, 0.95);
+  border: 1px solid rgba(178, 138, 80, 0.25);
+  border-radius: 24px;
+  box-shadow:
+    0 20px 65px rgba(67, 45, 33, 0.11),
+    0 3px 12px rgba(67, 45, 33, 0.04);
+  backdrop-filter: blur(15px);
+  animation: registerCardEnter 0.7s ease both;
+}
+
+/* Brand */
+
+.asara-auth-brand {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: var(--auth-espresso);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 33px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.asara-auth-brand:hover {
+  color: var(--auth-gold);
+}
+
+/* Heading */
+
+.asara-auth-card h1 {
+  margin: 0 0 7px;
+  color: var(--auth-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.asara-auth-card > p {
+  margin: 0 0 18px;
+  color: var(--auth-muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Form */
+
+.asara-auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.asara-auth-card form label {
+  margin-top: 7px;
+  color: var(--auth-espresso);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.asara-auth-card form > input,
+.asara-auth-card form .asara-password-wrapper > input {
+  width: 100%;
+  height: 45px;
+  padding: 0 14px;
+  color: var(--auth-dark);
+  background: #fbf8f3;
+  border: 1px solid var(--auth-border);
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+.asara-auth-card form input::placeholder {
+  color: #aa9b8c;
+}
+
+.asara-auth-card form input:focus {
+  background: #fff;
+  border-color: var(--auth-gold);
+  box-shadow: 0 0 0 4px rgba(178, 138, 80, 0.10);
+}
+
+/* Password wrapper */
+
+.asara-password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.asara-password-wrapper input {
+  padding-right: 47px !important;
+}
+
+.asara-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  color: var(--auth-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.asara-password-toggle:hover {
+  color: var(--auth-gold);
+}
+
+/* Password strength */
+
+.asara-password-strength {
+  margin-top: 8px;
+  padding: 12px;
+  background: #faf5ed;
+  border: 1px solid var(--auth-border);
+  border-radius: 10px;
+}
+
+.asara-strength-bars {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.asara-strength-bars span {
+  height: 5px;
+  border-radius: 10px;
+  background: #e5dbce;
+  transition: background 0.3s ease;
+}
+
+.asara-strength-bars span.strength-active {
+  background: var(--auth-gold);
+}
+
+.asara-password-strength > p {
+  margin: 0 0 9px !important;
+  color: var(--auth-muted);
+  font-size: 11px !important;
+}
+
+.asara-password-strength > p strong {
+  color: var(--auth-espresso);
+}
+
+/* Password rules */
+
+.asara-password-rules {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px 10px;
+}
+
+.asara-password-rules > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #988979;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.asara-password-rules > div svg {
+  flex-shrink: 0;
+}
+
+.asara-password-rules > div:has(svg.lucide-circle-check) {
+  color: #63815b;
+}
+
+/* Password match */
+
+.asara-password-match,
+.asara-password-mismatch {
+  margin: 4px 0 2px !important;
+  font-size: 11px !important;
+  font-weight: 600;
+}
+
+.asara-password-match {
+  color: #56804d !important;
+}
+
+.asara-password-mismatch {
+  color: #bd5149 !important;
+}
+
+/* Submit */
+
+.asara-auth-submit {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 13px;
+  color: #fff;
+  background: linear-gradient(120deg, #432d21, #654630);
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.asara-auth-submit:hover:not(:disabled) {
+  background: linear-gradient(120deg, #a47a48, #765435);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(67, 45, 33, 0.20);
+}
+
+.asara-auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Error */
+
+.asara-auth-error {
+  margin-bottom: 13px;
+  padding: 11px 13px;
+  color: #9a332d;
+  background: #fff0ed;
+  border: 1px solid #f0c9c3;
+  border-radius: 9px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Footer */
+
+.asara-auth-footer {
+  margin: 19px 0 0 !important;
+  padding-top: 15px;
+  border-top: 1px solid var(--auth-border);
+  color: var(--auth-muted);
+  font-size: 11px !important;
+  text-align: center;
+}
+
+.asara-auth-footer a {
+  color: var(--auth-gold);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.asara-auth-footer a:hover {
+  color: var(--auth-espresso);
+  text-decoration: underline;
+}
+
+/* Animations */
+
+@keyframes registerCardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes registerFloat {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(18px, 20px);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .asara-auth-page {
+    padding: 20px 14px 35px;
+  }
+
+  .asara-register-navigation {
+    margin-bottom: 19px;
+  }
+
+  .asara-register-back,
+  .asara-register-continue {
+    min-height: 38px;
+    padding: 8px 11px;
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .asara-auth-card {
+    width: 100%;
+    padding: 27px 21px 24px;
+    border-radius: 19px;
+  }
+
+  .asara-auth-brand {
+    font-size: 29px;
+  }
+
+  .asara-auth-card h1 {
+    font-size: 24px;
+  }
+
+  .asara-password-rules {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 360px) {
+  .asara-register-back,
+  .asara-register-continue {
+    padding: 8px;
+    font-size: 9px;
+  }
+
+  .asara-auth-card {
+    padding: 24px 16px;
+  }
+}
