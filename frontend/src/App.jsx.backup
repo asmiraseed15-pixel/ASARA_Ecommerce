@@ -1,0 +1,1062 @@
+
+
+import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  ArrowUpRight,
+  Sparkles,
+  Menu,
+  Search,
+  ShoppingBag,
+  X,
+  Mail,
+  Phone,
+  MapPin,
+  Heart,
+  ArrowRight,
+  ChevronRight,
+} from "lucide-react";
+
+import { useCart } from "./context/CartContext";
+import { useWishlist } from "./context/WishlistContext";
+import "./App.css";
+
+const API_URL = "http://127.0.0.1:8000/api/catalog/categories/";
+const PRODUCT_API_URL = "http://127.0.0.1:8000/api/catalog/products/";
+const BACKEND_URL = "http://127.0.0.1:8000";
+
+// =============================================
+// IMAGE URL HANDLER
+// =============================================
+
+function getImageUrl(value) {
+  if (!value) return "";
+
+  if (typeof value === "object") {
+    value =
+      value.image ||
+      value.image_url ||
+      value.url ||
+      value.src ||
+      "";
+  }
+
+  if (typeof value !== "string") return "";
+
+  if (value.startsWith("http://") || value.startsWith("https://")) {
+    return value;
+  }
+
+  if (value.startsWith("/")) {
+    return `${BACKEND_URL}${value}`;
+  }
+
+  return `${BACKEND_URL}/${value}`;
+}
+
+// =============================================
+// PRODUCT SLIDES
+// =============================================
+
+function createProductSlides(products) {
+  const slides = [];
+
+  products.forEach((product) => {
+    const imageList = Array.isArray(product.images)
+      ? product.images
+      : Array.isArray(product.product_images)
+        ? product.product_images
+        : [];
+
+    const validImages = imageList
+      .map((item) => getImageUrl(item))
+      .filter(Boolean);
+
+    const fallbackImage = getImageUrl(
+      product.primary_image ||
+      product.image ||
+      product.image_url ||
+      product.thumbnail
+    );
+
+    const finalImages = validImages.length
+      ? [...new Set(validImages)]
+      : fallbackImage
+        ? [fallbackImage]
+        : [];
+
+    finalImages.forEach((image, index) => {
+      slides.push({
+        id: `${product.id || product.slug || product.name}-${index}`,
+        productId: product.id,
+        name: product.name || product.title || "ASARA Collection",
+        slug: product.slug || "",
+        description:
+          product.short_description ||
+          product.description ||
+          "Discover beautiful living with ASARA.",
+        category:
+          product.category_name ||
+          product.category?.name ||
+          (typeof product.category === "string"
+            ? product.category
+            : "ASARA COLLECTION"),
+        price:
+          product.sale_price ??
+          product.discount_price ??
+          product.selling_price ??
+          product.price ??
+          null,
+        image,
+      });
+    });
+  });
+
+  return slides;
+}
+
+// =============================================
+// PRICE FORMATTER
+// =============================================
+
+function formatPrice(price) {
+  if (price === null || price === undefined || price === "") {
+    return "";
+  }
+
+  const numericPrice = Number(price);
+
+  if (!Number.isFinite(numericPrice)) {
+    return String(price);
+  }
+
+  return new Intl.NumberFormat("en-IN", {
+    style: "currency",
+    currency: "INR",
+    maximumFractionDigits: 0,
+  }).format(numericPrice);
+}
+
+// =============================================
+// COMMON ASARA FOOTER
+// =============================================
+
+function Footer() {
+  const socialLinks = [
+    {
+      name: "Instagram",
+      short: "IG",
+      url: "https://www.instagram.com/",
+    },
+    {
+      name: "Facebook",
+      short: "FB",
+      url: "https://www.facebook.com/",
+    },
+    {
+      name: "YouTube",
+      short: "YT",
+      url: "https://www.youtube.com/",
+    },
+    {
+      name: "Pinterest",
+      short: "PIN",
+      url: "https://www.pinterest.com/",
+    },
+    {
+      name: "LinkedIn",
+      short: "IN",
+      url: "https://www.linkedin.com/",
+    },
+  ];
+
+  return (
+    <footer className="asara-footer" id="contact">
+      {/* NEWSLETTER */}
+      <div className="footer-newsletter">
+        <div>
+          <span className="footer-eyebrow">
+            THE ASARA LETTER
+          </span>
+
+          <h2>
+            A little inspiration.
+            <br />
+            <em>A more beautiful everyday.</em>
+          </h2>
+
+          <p>
+            Discover new collections, thoughtful ideas
+            and special updates from ASARA.
+          </p>
+        </div>
+
+        <a href="/contact" className="newsletter-link">
+          Stay Connected
+          <ArrowUpRight size={19} />
+        </a>
+      </div>
+
+      {/* FOOTER CONTENT */}
+      <div className="footer-main">
+        {/* BRAND */}
+        <div className="footer-brand-column">
+          <a href="/" className="footer-logo">
+            <span className="footer-logo-mark">A</span>
+
+            <span>
+              <strong>ASARA</strong>
+              <small>LIVE BEAUTIFULLY.</small>
+            </span>
+          </a>
+
+          <p className="footer-brand-description">
+            Bringing together furniture, appliances,
+            electronics and lifestyle essentials for
+            beautiful everyday living.
+          </p>
+
+          <h4 className="footer-social-heading">
+            FOLLOW OUR JOURNEY
+          </h4>
+
+          <div className="footer-socials">
+            {socialLinks.map((social) => (
+              <a
+                key={social.name}
+                href={social.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`ASARA on ${social.name}`}
+                title={social.name}
+              >
+                {social.short}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        {/* EXPLORE */}
+        <div className="footer-column">
+          <h3>Explore</h3>
+
+          <a href="/">Home</a>
+          <a href="/shop">All Collections</a>
+          <a href="/shop?category=furniture">Furniture</a>
+          <a href="/shop?category=electronics">Electronics</a>
+          <a href="/shop?category=home-appliances">Home Appliances</a>
+          <a href="/shop?category=kitchen-dining">Kitchen & Dining</a>
+        </div>
+
+        {/* ABOUT */}
+        <div className="footer-column">
+          <h3>About ASARA</h3>
+
+          <a href="/about">Our Story</a>
+          <a href="/blog">Journal</a>
+          <a href="/testimonials">Customer Stories</a>
+          <a href="/contact">Contact Us</a>
+        </div>
+
+        {/* CUSTOMER CARE */}
+        <div className="footer-column">
+          <h3>Customer Care</h3>
+
+          <a href="/faq">FAQs</a>
+          <a href="/shipping-policy">Shipping Policy</a>
+          <a href="/return-policy">Returns & Refunds</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms">Terms & Conditions</a>
+        </div>
+
+        {/* CONTACT */}
+        <div className="footer-column footer-contact">
+          <h3>Get in Touch</h3>
+
+          <a href="mailto:hello@asara.com">
+            <Mail size={17} />
+            hello@asara.com
+          </a>
+
+          <a href="tel:+910000000000">
+            <Phone size={17} />
+            Contact Number
+          </a>
+
+          <span>
+            <MapPin size={17} />
+            India
+          </span>
+        </div>
+      </div>
+
+      {/* FOOTER BOTTOM */}
+      <div className="footer-bottom">
+        <p>
+          © {new Date().getFullYear()} ASARA.
+          All rights reserved.
+        </p>
+
+        <p className="footer-made">
+          Made with <Heart size={14} /> for beautiful living.
+        </p>
+
+        <div className="footer-bottom-links">
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+// =============================================
+// ASARA HOMEPAGE
+// =============================================
+
+function App() {
+  const navigate = useNavigate();
+
+  const { cartCount } = useCart();
+  const { wishlistCount } = useWishlist();
+
+  const [categories, setCategories] = useState([]);
+  const [slides, setSlides] = useState([]);
+
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  const [activeSlide, setActiveSlide] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState("");
+
+  // =============================================
+  // FETCH DJANGO DATA
+  // =============================================
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function loadHomepageData() {
+      try {
+        const [categoryResponse, productResponse] =
+          await Promise.all([
+            fetch(API_URL, { signal: controller.signal }),
+            fetch(PRODUCT_API_URL, { signal: controller.signal }),
+          ]);
+
+        if (!categoryResponse.ok) {
+          throw new Error("Unable to load categories");
+        }
+
+        if (!productResponse.ok) {
+          throw new Error("Unable to load products");
+        }
+
+        const categoryData = await categoryResponse.json();
+        const productData = await productResponse.json();
+
+        const categoryList = Array.isArray(categoryData)
+          ? categoryData
+          : categoryData.results || [];
+
+        const productList = Array.isArray(productData)
+          ? productData
+          : productData.results || [];
+
+        const activeCategories = categoryList.filter(
+          (item) => item.is_active && item.image
+        );
+
+        const productSlides = createProductSlides(productList);
+
+        setCategories(activeCategories);
+        setSlides(productSlides);
+        setError("");
+      } catch (err) {
+        if (err.name !== "AbortError") {
+          console.error("ASARA homepage error:", err);
+
+          setError(
+            "Unable to load collections. Please check your backend connection."
+          );
+        }
+      } finally {
+        if (!controller.signal.aborted) {
+          setLoading(false);
+        }
+      }
+    }
+
+    loadHomepageData();
+
+    return () => controller.abort();
+  }, []);
+
+  // =============================================
+  // AUTO SLIDER - EVERY 3 SECONDS
+  // =============================================
+
+  useEffect(() => {
+    if (isPaused || slides.length <= 1) return;
+
+    const timer = setInterval(() => {
+      setActiveSlide((current) => (current + 1) % slides.length);
+    }, 3000);
+
+    return () => clearInterval(timer);
+  }, [isPaused, slides.length]);
+
+  // =============================================
+  // SLIDER CONTROLS
+  // =============================================
+
+  const nextSlide = () => {
+    if (slides.length <= 1) return;
+
+    setActiveSlide((current) => (current + 1) % slides.length);
+  };
+
+  const previousSlide = () => {
+    if (slides.length <= 1) return;
+
+    setActiveSlide(
+      (current) => (current - 1 + slides.length) % slides.length
+    );
+  };
+
+  const goToSlide = (index) => {
+    setActiveSlide(index);
+  };
+
+  // =============================================
+  // CATEGORY SEARCH
+  // =============================================
+
+  const filteredCategories = categories.filter((category) =>
+    category.name.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
+  const closeMenu = () => setMenuOpen(false);
+  const currentSlide = slides[activeSlide];
+
+  return (
+    <div className="asara-page">
+      {/* HEADER */}
+      <header className="asara-header">
+        <a href="#home" className="brand" onClick={closeMenu}>
+          <span className="brand-mark">A</span>
+
+          <div>
+            <h1 className="brand-name">ASARA</h1>
+            <span className="brand-tagline">LIVE BEAUTIFULLY.</span>
+          </div>
+        </a>
+
+        <nav className={`desktop-nav ${menuOpen ? "nav-open" : ""}`}>
+          <a href="#home" onClick={closeMenu}>Home</a>
+          <a href="#categories" onClick={closeMenu}>Shop</a>
+          <a href="#about" onClick={closeMenu}>About Us</a>
+          <a href="#blog" onClick={closeMenu}>Blog</a>
+          <a href="#testimonials" onClick={closeMenu}>Testimonials</a>
+          <a href="#contact" onClick={closeMenu}>Contact</a>
+        </nav>
+
+        <div className="header-actions">
+          <button
+            aria-label="Search"
+            onClick={() => setSearchOpen(!searchOpen)}
+          >
+            <Search />
+          </button>
+
+          {/* WISHLIST */}
+          <button
+            type="button"
+            aria-label={`Wishlist ${wishlistCount} items`}
+            onClick={() => navigate("/wishlist")}
+            style={{ position: "relative" }}
+          >
+            <Heart />
+
+            {wishlistCount > 0 && (
+              <span
+                style={{
+                  position: "absolute",
+                  top: "-3px",
+                  right: "-5px",
+                  minWidth: "17px",
+                  height: "17px",
+                  padding: "0 4px",
+                  borderRadius: "50%",
+                  background: "#a87851",
+                  color: "#ffffff",
+                  fontSize: "9px",
+                  fontWeight: 800,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  lineHeight: 1,
+                }}
+              >
+                {wishlistCount > 99 ? "99+" : wishlistCount}
+              </span>
+            )}
+          </button>
+
+          {/* CART */}
+          <button
+            type="button"
+            aria-label={`Shopping bag ${cartCount} items`}
+            onClick={() => navigate("/cart")}
+            style={{ position: "relative" }}
+          >
+            <ShoppingBag />
+
+            {cartCount > 0 && (
+              <span
+                style={{
+                  position: "absolute",
+                  top: "-3px",
+                  right: "-5px",
+                  minWidth: "17px",
+                  height: "17px",
+                  padding: "0 4px",
+                  borderRadius: "50%",
+                  background: "#a87851",
+                  color: "#ffffff",
+                  fontSize: "9px",
+                  fontWeight: 800,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  lineHeight: 1,
+                }}
+              >
+                {cartCount > 99 ? "99+" : cartCount}
+              </span>
+            )}
+          </button>
+
+          <button
+            className="menu-button"
+            aria-label="Toggle menu"
+            onClick={() => setMenuOpen(!menuOpen)}
+          >
+            {menuOpen ? <X /> : <Menu />}
+          </button>
+        </div>
+      </header>
+
+      {/* SEARCH */}
+      {searchOpen && (
+        <div className="search-panel">
+          <Search size={20} />
+
+          <input
+            type="text"
+            placeholder="Search collections..."
+            value={searchTerm}
+            onChange={(event) => {
+              setSearchTerm(event.target.value);
+
+              document
+                .getElementById("categories")
+                ?.scrollIntoView({ behavior: "smooth" });
+            }}
+          />
+
+          <button
+            aria-label="Close search"
+            onClick={() => {
+              setSearchTerm("");
+              setSearchOpen(false);
+            }}
+          >
+            <X size={19} />
+          </button>
+        </div>
+      )}
+
+      <main>
+        {/* =====================================
+            3D PRODUCT HERO SLIDER
+        ====================================== */}
+
+        <section
+          className="hero-slider"
+          id="home"
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+        >
+          <div className="slider-background-glow"></div>
+          <div className="slider-orbit slider-orbit-one"></div>
+          <div className="slider-orbit slider-orbit-two"></div>
+
+          <div className="floating-decoration floating-one">✦</div>
+          <div className="floating-decoration floating-two">✧</div>
+          <div className="floating-decoration floating-three">✦</div>
+
+          <div className="hero-slider-inner">
+            {/* LEFT CONTENT */}
+            <div className="slider-content">
+              <motion.span
+                className="eyebrow"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+              >
+                <Sparkles size={16} />
+                THE ART OF BETTER LIVING
+              </motion.span>
+
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={currentSlide?.id || "default"}
+                  className="slider-text-content"
+                  initial={{ opacity: 0, y: 35 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -25 }}
+                  transition={{ duration: 0.55 }}
+                >
+                  <span className="slider-category">
+                    {currentSlide?.category || "WELCOME TO ASARA"}
+                  </span>
+
+                  <h2>
+                    {currentSlide
+                      ? currentSlide.name
+                      : "Make Every Space Beautiful."}
+                  </h2>
+
+                  <p>
+                    {currentSlide
+                      ? currentSlide.description
+                      : "Discover thoughtfully selected furniture, appliances, electronics and lifestyle essentials for the way you love to live."}
+                  </p>
+
+                  {currentSlide?.price !== null &&
+                    currentSlide?.price !== undefined &&
+                    currentSlide?.price !== "" && (
+                      <div className="slider-price">
+                        <span>Price</span>
+                        <strong>
+                          {formatPrice(currentSlide.price)}
+                        </strong>
+                      </div>
+                    )}
+
+                  <a
+                    href={
+                      currentSlide?.slug
+                        ? `/shop?product=${encodeURIComponent(currentSlide.slug)}`
+                        : "#categories"
+                    }
+                    className="hero-button"
+                  >
+                    Explore Collection
+                    <ArrowUpRight size={19} />
+                  </a>
+                </motion.div>
+              </AnimatePresence>
+
+              {/* SLIDER CONTROLS */}
+              <div className="slider-bottom-info">
+                <div className="slider-counter">
+                  <strong>
+                    {String(slides.length ? activeSlide + 1 : 1).padStart(2, "0")}
+                  </strong>
+
+                  <span></span>
+
+                  <small>
+                    {String(slides.length).padStart(2, "0")}
+                  </small>
+                </div>
+
+                <div className="slider-controls">
+                  <button
+                    type="button"
+                    onClick={previousSlide}
+                    aria-label="Previous product"
+                    disabled={slides.length <= 1}
+                  >
+                    ←
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={nextSlide}
+                    aria-label="Next product"
+                    disabled={slides.length <= 1}
+                  >
+                    →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* RIGHT PRODUCT IMAGE */}
+            <div className="slider-visual">
+              <div className="product-stage">
+                <div className="product-stage-circle"></div>
+                <div className="product-stage-ring"></div>
+
+                <AnimatePresence mode="wait">
+                  {currentSlide?.image ? (
+                    <motion.div
+                      className="slider-product-image"
+                      key={currentSlide.id}
+                      initial={{
+                        opacity: 0,
+                        scale: 0.72,
+                        rotateY: -25,
+                        x: 60,
+                      }}
+                      animate={{
+                        opacity: 1,
+                        scale: 1,
+                        rotateY: 0,
+                        x: 0,
+                      }}
+                      exit={{
+                        opacity: 0,
+                        scale: 0.8,
+                        rotateY: 25,
+                        x: -50,
+                      }}
+                      transition={{
+                        duration: 0.85,
+                        ease: [0.22, 1, 0.36, 1],
+                      }}
+                    >
+                      <motion.img
+                        src={currentSlide.image}
+                        alt={currentSlide.name}
+                        animate={{ y: [0, -13, 0] }}
+                        transition={{
+                          duration: 4,
+                          repeat: Infinity,
+                          ease: "easeInOut",
+                        }}
+                      />
+                    </motion.div>
+                  ) : (
+                    <motion.div
+                      className="slider-empty-product"
+                      initial={{ opacity: 0, scale: 0.7 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                    >
+                      <span>A</span>
+                      <strong>ASARA</strong>
+                      <small>LIVE BEAUTIFULLY.</small>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+
+                {/* FLOATING BADGE */}
+                <motion.div
+                  className="floating-product-badge"
+                  animate={{ y: [0, -12, 0], rotate: [0, 2, 0] }}
+                  transition={{
+                    duration: 4,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
+                >
+                  <Sparkles size={17} />
+                  <span>Beautifully Selected</span>
+                </motion.div>
+
+                <motion.div
+                  className="floating-product-note"
+                  animate={{ y: [0, 10, 0] }}
+                  transition={{
+                    duration: 5,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
+                >
+                  <span>THE ASARA EDIT</span>
+                  <strong>Made for living.</strong>
+                </motion.div>
+              </div>
+
+              {/* SLIDER DOTS */}
+              <div className="slider-dots">
+                {slides.map((slide, index) => (
+                  <button
+                    key={slide.id}
+                    type="button"
+                    aria-label={`Show product ${index + 1}`}
+                    className={activeSlide === index ? "active" : ""}
+                    onClick={() => goToSlide(index)}
+                  />
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div className="slider-status">
+            <span className={isPaused ? "status-paused" : "status-playing"}></span>
+            {isPaused ? "PAUSED" : "AUTOMATIC SHOWCASE"}
+            <span className="slider-status-time">03 SEC</span>
+          </div>
+        </section>
+
+        {/* =====================================
+            CATEGORIES
+        ====================================== */}
+
+        <section className="category-section" id="categories">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">CURATED FOR YOUR HOME</span>
+              <h2>Explore Our Collections</h2>
+              <p>
+                Everything you love, thoughtfully brought together.
+              </p>
+            </div>
+
+            <span className="collection-count">
+              {String(categories.length).padStart(2, "0")} COLLECTIONS
+            </span>
+          </div>
+
+          {loading && (
+            <div className="status-message">
+              <div className="loading-spinner"></div>
+              Preparing your collections...
+            </div>
+          )}
+
+          {error && (
+            <div className="status-message error-message">
+              {error}
+
+              <button onClick={() => window.location.reload()}>
+                Try Again
+              </button>
+            </div>
+          )}
+
+          {!loading && !error && filteredCategories.length === 0 && (
+            <div className="status-message">
+              {searchTerm
+                ? "No matching collections found."
+                : "No collections available yet."}
+            </div>
+          )}
+
+          {!loading && !error && filteredCategories.length > 0 && (
+            <div className="category-grid">
+              {filteredCategories.map((category, index) => (
+                <motion.a
+                  href={`/shop?category=${encodeURIComponent(category.slug)}`}
+                  className="category-card"
+                  key={category.id}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  whileHover={{
+                    y: -10,
+                    rotateX: 3,
+                    rotateY: -3,
+                  }}
+                  transition={{
+                    duration: 0.55,
+                    delay: index * 0.09,
+                  }}
+                >
+                  <div className="category-image">
+                    <img
+                      src={getImageUrl(category.image)}
+                      alt={category.name}
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div className="image-overlay"></div>
+
+                  <div className="category-card-content">
+                    <span className="category-number">
+                      COLLECTION {String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <h3>{category.name}</h3>
+
+                    <span className="shop-link">
+                      Explore Collection
+                      <ArrowUpRight size={18} />
+                    </span>
+                  </div>
+                </motion.a>
+              ))}
+            </div>
+          )}
+        </section>
+
+        {/* =====================================
+            ABOUT
+        ====================================== */}
+
+        <section className="about-section" id="about">
+          <div className="about-decoration">
+            <span>A</span>
+          </div>
+
+          <motion.div
+            className="about-content"
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <span className="eyebrow">
+              THE ASARA EXPERIENCE
+            </span>
+
+            <h2>
+              Beautiful Living
+              <br />
+              <em>Begins Here.</em>
+            </h2>
+
+            <p>
+              At ASARA, we bring together furniture, home appliances,
+              electronics and lifestyle essentials to make everyday
+              living more beautiful, comfortable and convenient.
+            </p>
+
+            <a href="#categories" className="text-link">
+              Discover ASARA
+              <ArrowRight size={18} />
+            </a>
+          </motion.div>
+        </section>
+
+        {/* =====================================
+            BLOG
+        ====================================== */}
+
+        <section className="blog-section" id="blog">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">THE ASARA JOURNAL</span>
+              <h2>Ideas for Inspired Living</h2>
+              <p>
+                Inspiration, useful guides and thoughtful ideas
+                for your everyday life.
+              </p>
+            </div>
+
+            <a href="/blog" className="text-link">
+              Explore More
+              <ArrowUpRight size={18} />
+            </a>
+          </div>
+
+          <div className="blog-grid">
+            <motion.article whileHover={{ y: -7 }}>
+              <div className="blog-icon">01</div>
+              <span>HOME INSPIRATION</span>
+              <h3>Creating a Beautiful Living Space</h3>
+              <p>
+                Explore ideas for making your home warm,
+                elegant and comfortable.
+              </p>
+              <a href="/blog">
+                Read More <ChevronRight size={16} />
+              </a>
+            </motion.article>
+
+            <motion.article whileHover={{ y: -7 }}>
+              <div className="blog-icon">02</div>
+              <span>BUYING GUIDE</span>
+              <h3>Choosing the Right Home Appliances</h3>
+              <p>
+                Understand the features that matter before
+                choosing your appliances.
+              </p>
+              <a href="/blog">
+                Read More <ChevronRight size={16} />
+              </a>
+            </motion.article>
+
+            <motion.article whileHover={{ y: -7 }}>
+              <div className="blog-icon">03</div>
+              <span>SMART LIVING</span>
+              <h3>Small Changes, Better Living</h3>
+              <p>
+                Discover practical ideas to make everyday
+                life easier and more enjoyable.
+              </p>
+              <a href="/blog">
+                Read More <ChevronRight size={16} />
+              </a>
+            </motion.article>
+          </div>
+        </section>
+
+        {/* =====================================
+            TESTIMONIALS
+        ====================================== */}
+
+        <section className="testimonial-section" id="testimonials">
+          <div className="section-heading">
+            <div>
+              <span className="eyebrow">CUSTOMER STORIES</span>
+
+              <h2>
+                Your Experience
+                <br />
+                <em>Matters to Us.</em>
+              </h2>
+
+              <p>
+                Every customer experience helps us grow.
+                We look forward to sharing genuine stories
+                and verified feedback from our customers.
+              </p>
+            </div>
+          </div>
+
+          <div className="testimonial-empty">
+            <Sparkles size={23} />
+            <h3>Your story could be here.</h3>
+            <p>
+              Customer testimonials will appear here as
+              verified feedback is received.
+            </p>
+          </div>
+        </section>
+
+        {/* =====================================
+            BRAND PROMISE
+        ====================================== */}
+
+        <section className="brand-note">
+          <span>THE ASARA PROMISE</span>
+          <h2>Live beautifully. Every day.</h2>
+
+          <p>
+            Thoughtful choices. Beautiful spaces. Better living.
+          </p>
+
+          <a href="#categories" className="hero-button">
+            Shop Collections
+            <ArrowUpRight size={18} />
+          </a>
+        </section>
+      </main>
+
+      {/* COMMON FOOTER */}
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
